@@ -1,0 +1,15 @@
+# Requirements for Precursor-Genome-Alpha notebooks
+#
+# Python >= 3.11 required (uses match statements, type union syntax X | Y,
+# and list[...] / dict[...] built-in generics in type hints).
+# Tested on Python 3.11.11.
+#
+# Install:
+#   pip install -r requirements.txt
+
+joblib>=1.5.3
+lxml>=6.0.4
+matplotlib>=3.9.1
+numpy>=2.2.6
+pandas>=2.2.2
+pydantic>=2.12.5

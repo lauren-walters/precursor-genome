@@ -1,0 +1,126 @@
+{
+    "titles": [
+        {
+            "title": "Precursor Genome"
+        }
+    ],
+    "descriptions": [
+        {
+            "description": "A dataset of ~1,035 pairwise solid-state (ceramic) synthesis experiments performed by the A-Lab self-driving laboratory, with raw XRD data and automated Rietveld refinement results.",
+            "descriptionType": "Abstract"
+        }
+    ],
+    "creators": [
+        {
+            "nameType": "Personal",
+            "name": "Walters, Lauren",
+            "givenName": "Lauren",
+            "familyName": "Walters",
+            "nameIdentifiers": [
+                {
+                    "nameIdentifier": "https://orcid.org/0000-0002-9710-9146",
+                    "nameIdentifierScheme": "ORCID",
+                    "schemeUri": "https://orcid.org"
+                }
+            ],
+            "affiliation": [
+                {
+                    "name": "Lawrence Berkeley National Laboratory"
+                }
+            ]
+        },
+        {
+            "nameType": "Personal",
+            "name": "McDermott, Matthew J.",
+            "givenName": "Matthew J.",
+            "familyName": "McDermott",
+            "nameIdentifiers": [
+                {
+                    "nameIdentifier": "https://orcid.org/0000-0002-4071-3000",
+                    "nameIdentifierScheme": "ORCID",
+                    "schemeUri": "https://orcid.org"
+                }
+            ],
+            "affiliation": [
+                {
+                    "name": "Lawrence Berkeley National Laboratory"
+                }
+            ]
+        },
+        {
+            "nameType": "Personal",
+            "name": "Rendy, Bernardus",
+            "givenName": "Bernardus",
+            "familyName": "Rendy",
+            "nameIdentifiers": [
+                {
+                    "nameIdentifier": "https://orcid.org/0000-0001-8309-6279",
+                    "nameIdentifierScheme": "ORCID",
+                    "schemeUri": "https://orcid.org"
+                }
+            ],
+            "affiliation": [
+                {
+                    "name": "Lawrence Berkeley National Laboratory"
+                }
+            ]
+        },
+        {
+            "nameType": "Personal",
+            "name": "Fei, Yuxing",
+            "givenName": "Yuxing",
+            "familyName": "Fei",
+            "nameIdentifiers": [
+                {
+                    "nameIdentifier": "https://orcid.org/0000-0002-1225-2083",
+                    "nameIdentifierScheme": "ORCID",
+                    "schemeUri": "https://orcid.org"
+                }
+            ],
+            "affiliation": [
+                {
+                    "name": "Lawrence Berkeley National Laboratory"
+                }
+            ]
+        },
+        {
+            "nameType": "Personal",
+            "name": "Ceder, Gerbrand",
+            "givenName": "Gerbrand",
+            "familyName": "Ceder",
+            "nameIdentifiers": [
+                {
+                    "nameIdentifier": "https://orcid.org/0000-0002-9021-279X",
+                    "nameIdentifierScheme": "ORCID",
+                    "schemeUri": "https://orcid.org"
+                }
+            ],
+            "affiliation": [
+                {
+                    "name": "Lawrence Berkeley National Laboratory"
+                }
+            ]
+        }
+    ],
+    "rightsList": [
+        {
+            "rights": "Creative Commons Attribution 4.0 International",
+            "rightsUri": "https://creativecommons.org/licenses/by/4.0/",
+            "rightsIdentifier": "cc-by-4.0",
+            "rightsIdentifierScheme": "SPDX",
+            "schemeUri": "https://spdx.org/licenses/"
+        }
+    ],
+    "relatedIdentifiers": [
+        {
+            "relatedIdentifier": "https://github.com/[TBD]",
+            "relatedIdentifierType": "URL",
+            "relationType": "IsSupplementTo"
+        }
+    ],
+    "resourceType": {
+        "resourceTypeGeneral": "Dataset"
+    },
+    "publisher": "Lawrence Berkeley National Laboratory",
+    "doi": "10.5281/zenodo.21285545"
+}

@@ -1,0 +1,22 @@
+# data/ is archived on Zenodo, not bundled in this GitHub repository (see README.md)
+data/
+
+# Keep the outputs/ directory tracked, but not its generated contents
+outputs/*
+!outputs/.gitkeep
+
+# Python bytecode cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Internal-only notes, not part of the public release
+KNOWN_ISSUES.md
+
+# Zenodo upload staging (large archives, uploaded manually, not part of the GitHub repo)
+zenodo_upload/
